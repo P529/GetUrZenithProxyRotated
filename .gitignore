@@ -1,0 +1,18 @@
+# Gradle
+.gradle/
+build/
+run/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# System
+thumbs.db
+.DS_Store
+
+# ZenithProxy Source (Ignored as requested)
+ZenithProxy/
